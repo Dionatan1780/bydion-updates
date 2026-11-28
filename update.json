@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 144,
-  "latestVersionName": "4.0.104",
+  "latestVersionCode": 145,
+  "latestVersionName": "4.0.105",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.104/BYDION-4.0.104.apk",
-  "sha256": "f1b7e61f209dc12ae5766e3728bd025b9bb7fcc9fbfb2fa57b4984f18044ba55",
-  "size": 104443846,
-  "notes": "VERSÃO DE TESTE: dashcam em segundo plano e captura compartilhada com o celular; menor espera na negociação inicial. 274 testes Android e 55 do painel aprovados. Mesmo pacote e assinatura original; atualize por cima. A atualização da lista de gravações depende da publicação pendente do painel web. Estacionamento limitado e experimental no King Android 10; consumo de 12 V, reprodução/rotação dos clipes e testes finais ainda pendentes. Não é sentinela permanente. Atualize com o carro estacionado e ADB interno autorizado."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.105/BYDION-4.0.105.apk",
+  "sha256": "b889686c670589f2e20e56f0dade869586c9badd2fd2479752cc4121a455f967",
+  "size": 104447942,
+  "notes": "VERSÃO DE TESTE: atualização com cartão visível, percentual/MB e confirmação da versão instalada ao reabrir. ADB primeiro em todas as categorias; Android como alternativa explícita apenas antes de uma instalação começar. 304 testes Android aprovados. Mesmo pacote e certificado original; dados preservados. Se a dashcam estiver gravando, encerre o clipe antes de atualizar. O cartão novo aparece depois de instalar a 4.0.105. Câmeras/estacionamento seguem experimentais. Atualize com o carro estacionado."
 }
