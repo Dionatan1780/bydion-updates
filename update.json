@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 145,
-  "latestVersionName": "4.0.105",
+  "latestVersionCode": 149,
+  "latestVersionName": "4.0.109",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.105/BYDION-4.0.105.apk",
-  "sha256": "b889686c670589f2e20e56f0dade869586c9badd2fd2479752cc4121a455f967",
-  "size": 104447942,
-  "notes": "VERSÃO DE TESTE: atualização com cartão visível, percentual/MB e confirmação da versão instalada ao reabrir. ADB primeiro em todas as categorias; Android como alternativa explícita apenas antes de uma instalação começar. 304 testes Android aprovados. Mesmo pacote e certificado original; dados preservados. Se a dashcam estiver gravando, encerre o clipe antes de atualizar. O cartão novo aparece depois de instalar a 4.0.105. Câmeras/estacionamento seguem experimentais. Atualize com o carro estacionado."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.109/BYDION-4.0.109.apk",
+  "sha256": "0bc21b27d97e5f065252bdaafc9cccf1564e88196f4dea01d0ebf4569eb2be51",
+  "size": 104464326,
+  "notes": "VERSÃO DE TESTE: controles separados de DASHCAM e SENTINELA no celular, tela da central simplificada para QR e permissões, botões das câmeras reposicionados e novo desenho do carro. Ajustes de leitura da ignição e recuperação do Wi-Fi. 345 testes Android e 79 do painel aprovados. Mesmo pacote e certificado original. USB contínuo e potência instantânea ainda pendentes de validação no King; sentinela experimental com prazo limitado, teste inicial de 2 minutos. Atualize com o carro estacionado e finalize o clipe em andamento antes de instalar."
 }
