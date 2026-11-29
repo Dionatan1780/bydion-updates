@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 150,
-  "latestVersionName": "4.0.110",
+  "latestVersionCode": 152,
+  "latestVersionName": "4.0.112",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.110/BYDION-4.0.110.apk",
-  "sha256": "28afd340d77810eeded6bfc09d909b245342c98e91bc4822a2dea515416d76d8",
-  "size": 104464326,
-  "notes": "CORREÇÃO DE TESTE: retomada da base após atualizar, preservação do vínculo e confirmação visível do QR na central. Observador ou cartão indisponíveis não interrompem toda a base; a captura continua exigindo as permissões e a liberação das câmeras originais. Atualizador com consulta nova e correção da mensagem de versão anterior. 354 testes Android e 15 testes web de pareamento aprovados. Mesmo pacote e certificado original. Validação no King pendente; USB contínuo e sentinela prolongado ainda não validados. Atualize com o carro estacionado e finalize a gravação em andamento."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.112/BYDION-4.0.112.apk",
+  "sha256": "f93e5e595f48105866beb9c9152352412ff1b9f343571758312db0328821f0dc",
+  "size": 104542248,
+  "notes": "VERSÃO DE TESTE: pacote completo loja e câmeras por R$ 100/ano ou liberação manual. Licenças e datas anteriores preservadas. Segundo QR para abrir o Meu BYDION após salvar as permissões. Preparação da conexão rápida sem capturar câmera/microfone e reaproveitamento entre abas; novas leituras de câmbio e odômetros EV/HEV. 365 testes Android e 111 testes do painel aprovados. Painel e cobrança publicados; checkout de R$ 100 conferido. IMEI, loja, ADB interno, instalador, Freeform, lingueta e voz preservados. Validação desta versão no King pendente; potência/torque, USB contínuo e sentinela prolongado ainda não validados. Atualize com o carro estacionado e finalize a gravação em andamento."
 }
