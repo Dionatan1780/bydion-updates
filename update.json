@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 152,
-  "latestVersionName": "4.0.112",
+  "latestVersionCode": 153,
+  "latestVersionName": "4.0.113",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.112/BYDION-4.0.112.apk",
-  "sha256": "f93e5e595f48105866beb9c9152352412ff1b9f343571758312db0328821f0dc",
-  "size": 104542248,
-  "notes": "VERSÃO DE TESTE: pacote completo loja e câmeras por R$ 100/ano ou liberação manual. Licenças e datas anteriores preservadas. Segundo QR para abrir o Meu BYDION após salvar as permissões. Preparação da conexão rápida sem capturar câmera/microfone e reaproveitamento entre abas; novas leituras de câmbio e odômetros EV/HEV. 365 testes Android e 111 testes do painel aprovados. Painel e cobrança publicados; checkout de R$ 100 conferido. IMEI, loja, ADB interno, instalador, Freeform, lingueta e voz preservados. Validação desta versão no King pendente; potência/torque, USB contínuo e sentinela prolongado ainda não validados. Atualize com o carro estacionado e finalize a gravação em andamento."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.113/BYDION-4.0.113.apk",
+  "sha256": "615d8b4f23f29b3c2cd7df95ff42297484b737899a698d569e802d6b942f3fca",
+  "size": 104546344,
+  "notes": "VERSÃO DE TESTE: escolha MENSAL de R$ 25 por um mês ou ANUAL de R$ 100 por 12 meses para o pacote completo loja e câmeras. Pagamento único, sem renovação automática. Liberação manual e validades existentes preservadas. Opções disponíveis no celular em ASSINATURA BYDION e na tela de pagamento da central. Checkout mensal real conferido em R$ 25,00, sem pagar. Mantidas as melhorias da 4.0.112, IMEI, loja, ADB interno, instalador, Freeform, lingueta e voz. 366 testes Android, 111 testes do painel, 18 de pagamento, 10 do Worker e 60 verificações SQL aprovados. Validação no King pendente. Atualize com o carro estacionado e finalize a gravação em andamento."
 }
