@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 149,
-  "latestVersionName": "4.0.109",
+  "latestVersionCode": 150,
+  "latestVersionName": "4.0.110",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.109/BYDION-4.0.109.apk",
-  "sha256": "0bc21b27d97e5f065252bdaafc9cccf1564e88196f4dea01d0ebf4569eb2be51",
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.110/BYDION-4.0.110.apk",
+  "sha256": "28afd340d77810eeded6bfc09d909b245342c98e91bc4822a2dea515416d76d8",
   "size": 104464326,
-  "notes": "VERSÃO DE TESTE: controles separados de DASHCAM e SENTINELA no celular, tela da central simplificada para QR e permissões, botões das câmeras reposicionados e novo desenho do carro. Ajustes de leitura da ignição e recuperação do Wi-Fi. 345 testes Android e 79 do painel aprovados. Mesmo pacote e certificado original. USB contínuo e potência instantânea ainda pendentes de validação no King; sentinela experimental com prazo limitado, teste inicial de 2 minutos. Atualize com o carro estacionado e finalize o clipe em andamento antes de instalar."
+  "notes": "CORREÇÃO DE TESTE: retomada da base após atualizar, preservação do vínculo e confirmação visível do QR na central. Observador ou cartão indisponíveis não interrompem toda a base; a captura continua exigindo as permissões e a liberação das câmeras originais. Atualizador com consulta nova e correção da mensagem de versão anterior. 354 testes Android e 15 testes web de pareamento aprovados. Mesmo pacote e certificado original. Validação no King pendente; USB contínuo e sentinela prolongado ainda não validados. Atualize com o carro estacionado e finalize a gravação em andamento."
 }
