@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 153,
-  "latestVersionName": "4.0.113",
+  "latestVersionCode": 158,
+  "latestVersionName": "4.0.118",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.113/BYDION-4.0.113.apk",
-  "sha256": "615d8b4f23f29b3c2cd7df95ff42297484b737899a698d569e802d6b942f3fca",
-  "size": 104546344,
-  "notes": "VERSÃO DE TESTE: escolha MENSAL de R$ 25 por um mês ou ANUAL de R$ 100 por 12 meses para o pacote completo loja e câmeras. Pagamento único, sem renovação automática. Liberação manual e validades existentes preservadas. Opções disponíveis no celular em ASSINATURA BYDION e na tela de pagamento da central. Checkout mensal real conferido em R$ 25,00, sem pagar. Mantidas as melhorias da 4.0.112, IMEI, loja, ADB interno, instalador, Freeform, lingueta e voz. 366 testes Android, 111 testes do painel, 18 de pagamento, 10 do Worker e 60 verificações SQL aprovados. Validação no King pendente. Atualize com o carro estacionado e finalize a gravação em andamento."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.118/BYDION-4.0.118.apk",
+  "sha256": "1d2c866840377ccabb5bcb6c2769d28de96c54e39cead5c7bc5e1987b6ee1273",
+  "size": 104566824,
+  "notes": "Câmeras e dashcam em segundo plano com áudio autorizado e vídeos por dia no cartão. Conexão com sinalização priorizada e TURN temporário. Painel com estado real; abas Dashcam e Sentinela separadas. Velo Play 1.5.0 na loja. Câmeras R$ 25/mês; pacote completo R$ 100/ano. Preservados IMEI, loja, ADB interno, Freeform, lingueta e voz. Testada no King Android 10. A abertura inicial ainda tem demora; Sentinela é teste limitado de 2 minutos e energia contínua não validada. Não aplica suspensão/remoção automática a clientes. Atualize estacionado e finalize a gravação antes de instalar."
 }
