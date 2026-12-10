@@ -1,3 +1,11 @@
+# BYDION Tools 4.0.141 — 10/12/2026
+
+[Baixar APK 4.0.141](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/BYDION-4.0.141.apk) · [Correcoes e pendencias](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/README-BYDION-4.0.141.md)
+
+Lingueta: janela expandida dimensionada pelo display fisico para evitar cortes. Inclui Maps Denza e ajustes USB/Geely. 90 testes Android aprovados; assinatura original. Validacao fisica na central ainda pendente. Cameras/Sentinela com ignicao desligada nao foram declarados resolvidos.
+
+---
+
 # BYDION Tools
 
 Canal oficial de atualizações do BYDION Tools para centrais multimídia.
