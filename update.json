@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 159,
-  "latestVersionName": "4.0.119",
+  "latestVersionCode": 181,
+  "latestVersionName": "4.0.141",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.119/BYDION-4.0.119.apk",
-  "sha256": "209d8bf83bf32232bb359f63044a80222520a783914e7d1186078320fb6e6b16",
-  "size": 104566824,
-  "notes": "Corrige diagnóstico ADB do King e exibe autorização local salva. Painel com busca por nome, ID, pedido e datas, paginação real e exclusão reversível em Arquivadas. Reforça bloqueio de downloads para serviços suspensos. Suspensão e reativação testadas no King Android 10 com app novo autorizado; não inclui apps antigos nem habilita outras centrais automaticamente. Preserva loja, IMEI, Freeform, lingueta, voz e câmeras. Atualize estacionado e finalize gravações antes de instalar. Demais modelos, reboot/offline e remoção via painel ainda exigem validação."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/BYDION-4.0.141.apk",
+  "sha256": "b0f4aa059cadbd478d3b5d912b16c11a0a8cda69e9a38eb5f0064a8b7df71449",
+  "size": 104690117,
+  "notes": "Corrige janela da lingueta expandida para evitar grade/textos cortados. Inclui ajustes Denza/Geely descritos no README. 90 testes Android passaram; assinatura original. Validação física da lingueta, atualização por cima e Geely ainda pendente. Câmeras/Sentinela com ignição desligada não foram declarados resolvidos. Atualize estacionado."
 }
