@@ -1,3 +1,11 @@
+# BYDION Tools 4.0.142 — 10/12/2026
+
+[Baixar APK 4.0.142](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/BYDION-4.0.142.apk) · [Alterações e pendências](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/README-BYDION-4.0.142.md)
+
+Preparação USB em lote com seleção de aplicativos, escolha única do pendrive e resultado individual. FilmTV na aba Denza. Atualização por cima da 4.0.141 e cópia de dois APKs verificadas no King Android 10; 72 testes Android selecionados aprovados. Assinatura original. Sentinela com ignição desligada ainda depende de validação física; consulte as demais limitações no README.
+
+---
+
 # BYDION Tools 4.0.141 — 10/12/2026
 
 [Baixar APK 4.0.141](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/BYDION-4.0.141.apk) · [Correcoes e pendencias](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/README-BYDION-4.0.141.md)
