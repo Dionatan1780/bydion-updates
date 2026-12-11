@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 181,
-  "latestVersionName": "4.0.141",
+  "latestVersionCode": 182,
+  "latestVersionName": "4.0.142",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/BYDION-4.0.141.apk",
-  "sha256": "b0f4aa059cadbd478d3b5d912b16c11a0a8cda69e9a38eb5f0064a8b7df71449",
-  "size": 104690117,
-  "notes": "Corrige janela da lingueta expandida para evitar grade/textos cortados. Inclui ajustes Denza/Geely descritos no README. 90 testes Android passaram; assinatura original. Validação física da lingueta, atualização por cima e Geely ainda pendente. Câmeras/Sentinela com ignição desligada não foram declarados resolvidos. Atualize estacionado."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/BYDION-4.0.142.apk",
+  "sha256": "f2a37014a4f699257c96b91fe3ff29233c92f6aa6a27d084472a2c9245d8549a",
+  "size": 104694213,
+  "notes": "Preparação USB em lote: selecione vários apps ou todos e escolha o pendrive uma vez. FilmTV na aba Denza. Atualização por cima e cópia de dois APKs conferidas no King; 72 testes selecionados aprovados. Assinatura original. Sentinela com ignição desligada ainda não homologado; demais pendências no README da release. Atualize estacionado."
 }
