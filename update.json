@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 182,
-  "latestVersionName": "4.0.142",
+  "latestVersionCode": 203,
+  "latestVersionName": "4.0.163",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/BYDION-4.0.142.apk",
-  "sha256": "f2a37014a4f699257c96b91fe3ff29233c92f6aa6a27d084472a2c9245d8549a",
-  "size": 104694213,
-  "notes": "Preparação USB em lote: selecione vários apps ou todos e escolha o pendrive uma vez. FilmTV na aba Denza. Atualização por cima e cópia de dois APKs conferidas no King; 72 testes selecionados aprovados. Assinatura original. Sentinela com ignição desligada ainda não homologado; demais pendências no README da release. Atualize estacionado."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.163/BYDION-4.0.163.apk",
+  "sha256": "cecdbd3c67fbf0f999feada8292900d31e25fa123cc5453b862c535f0973efbc",
+  "size": 101716248,
+  "notes": "Retomada de GPS/rede e ativação explícita da localização Android na central, respeitando permissões. Melhorias acumuladas do observador e início automático. Atualização por cima validada no King, GPS real e Dashcam com áudio retomados; 140 testes selecionados aprovados. Assinatura original e dados preservados. Mapa no celular, novo ciclo de ignição e demais modelos ainda pendentes; veja as notas. Atualize estacionado."
 }
