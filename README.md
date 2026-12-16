@@ -1,3 +1,17 @@
+# BYDION Tools 4.0.163 — 16/12/2026
+
+[Baixar APK 4.0.163](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.163/BYDION-4.0.163.apk) · [Notas e pendências](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.163)
+
+Corrige a retomada da escuta GPS/rede e adiciona ativação explícita da localização Android na central, reaproveitando o ADB autorizado e respeitando restrições do sistema. Inclui as melhorias acumuladas de recuperação limitada do observador e início automático. Dados e configurações existentes são preservados.
+
+Validado no King Android 10: atualização por cima da 4.0.162 com a assinatura original, UID preservado, ouvintes GPS/rede ativos, posição real com precisão de 4 m, base e observador ativos, Dashcam retomada com áudio no cartão. Sentinela armado. 140 testes distintos selecionados aprovados no computador.
+
+Pendentes nesta versão: mapa/nome Wi-Fi no celular, fluxo de ativação a partir do GPS desligado, novo ciclo de ignição/reboot e homologação física nos demais modelos. Não declara Sentinela e energia resolvidos em todos os veículos. Consulte as notas antes de atualizar e faça a instalação estacionado.
+
+Pacote `com.bydion.tools` · código 203 · 101.716.248 bytes. SHA-256: `cecdbd3c67fbf0f999feada8292900d31e25fa123cc5453b862c535f0973efbc`.
+
+---
+
 # BYDION Tools 4.0.142 — 10/12/2026
 
 [Baixar APK 4.0.142](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/BYDION-4.0.142.apk) · [Alterações e pendências](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/README-BYDION-4.0.142.md)
