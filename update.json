@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 203,
-  "latestVersionName": "4.0.163",
+  "latestVersionCode": 207,
+  "latestVersionName": "4.0.167",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.163/BYDION-4.0.163.apk",
-  "sha256": "cecdbd3c67fbf0f999feada8292900d31e25fa123cc5453b862c535f0973efbc",
-  "size": 101716248,
-  "notes": "Retomada de GPS/rede e ativação explícita da localização Android na central, respeitando permissões. Melhorias acumuladas do observador e início automático. Atualização por cima validada no King, GPS real e Dashcam com áudio retomados; 140 testes selecionados aprovados. Assinatura original e dados preservados. Mapa no celular, novo ciclo de ignição e demais modelos ainda pendentes; veja as notas. Atualize estacionado."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.167/BYDION-4.0.167.apk",
+  "sha256": "82a8a20931512cb79b9605b0503065a0af2ad7ed3ae333a9ff76e9cd80bcd15d",
+  "size": 101724440,
+  "notes": "Melhorias na recuperação da localização após estacionamento reconhecido no King Android 10, cache da última posição com horário real, consultas de GPS/estado em fila independente e checagem alternativa do observador. Assinatura original, atualização por cima instalada no King, Dashcam com áudio gravando no cartão e 245 testes aprovados. Validação no celular e novo ciclo completo de ignição desta versão ainda pendentes; não declara Sentinela homologado em todos os modelos nem abertura sem atraso. Consulte as notas. Atualize estacionado, com a central ligada."
 }
