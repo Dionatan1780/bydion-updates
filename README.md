@@ -1,46 +1,40 @@
-# BYDION Tools 4.0.167 — 17/12/2026
+# BYDION Tools 4.0.171 — 17/12/2026
 
-[Baixar APK 4.0.167](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.167/BYDION-4.0.167.apk) · [Release e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.167)
+[Baixar APK 4.0.171](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.171/BYDION-4.0.171.apk) · [Release e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.171)
 
-Instale por cima, sem desinstalar nem limpar dados. Nas versões compatíveis, use **ATUALIZAR BYDION → VERIFICAR AGORA → ATUALIZAR POR ADB**, com ADB previamente autorizado. Versões muito antigas com limite de 50 MiB precisam instalar o APK manualmente uma vez.
+Instale por cima, sem desinstalar nem limpar dados. Nas versões compatíveis, use **ATUALIZAR BYDION → VERIFICAR AGORA → ATUALIZAR POR ADB**, com ADB previamente autorizado. Versões muito antigas com limite de 50 MiB precisam instalar o APK manualmente uma vez. Atualize estacionado, com a central ligada.
 
+## Primeiro acesso simplificado
 
-Atualização assinada com a chave original, destinada à instalação por cima do BYDION existente. Atualize com o veículo estacionado e a central ligada.
+1. Abra CÂMERAS e confirme o preparo e as solicitações Android/ADB que forem necessárias. Autorizações válidas são reaproveitadas.
+2. Leia o QR CRIAR CONTA, cadastre e-mail e senha e confirme o e-mail recebido. Quem já tem conta pode pular essa leitura.
+3. Na central, toque JÁ TENHO CONTA · CONECTAR ESTA CENTRAL. Leia o QR de conexão, solicite o vínculo e confirme o e-mail correto na central.
+4. Depois de vincular, use o Meu BYDION no celular. Conta já vinculada não precisa refazer o cadastro ou QR a cada acesso.
 
-## Melhorias
+Cadastro e confirmação de e-mail não consomem mais o prazo do QR de vínculo. Falhas temporárias de rede permitem repetir com o mesmo QR; a confirmação após segundo plano é conferida antes de declarar expiração. QR aberto numa aba existente também é reconhecido. O prazo de segurança permanece: uma tentativa realmente expirada, cancelada, recusada ou encerrada pode precisar de novo QR.
 
-- Recuperação única da localização anteriormente ligada após uma transição de estacionamento reconhecida no King Android 10. Reutiliza a autorização ADB existente; respeita permissões e compartilhamento.
-- Última posição autorizada mantida em memória com o horário real da leitura.
-- Consultas de GPS e estado em fila independente das operações de mídia e arquivos, reduzindo uma fonte de espera interna.
-- Ajuste da checagem alternativa do observador em estacionamento quando a acessibilidade não fornece janelas. Câmera original ocupada e visibilidade desconhecida continuam protegidas.
-- Correções acumuladas das versões 4.0.164–4.0.166.
+Pagamento ou aprovação administrativa continuam necessários para liberar o serviço.
 
-Catálogos, licenças, favoritos, layout, AI e processo de energia/USB preservados nesta atualização.
+## Verificado e preservado
 
-## Verificado
+95 testes Android e 63 web aprovados. Release assinado com o certificado original e 22 classes JNI preservadas. Site publicado e 77 arquivos públicos conferidos. Simulação local de cadastro, confirmação, login, vínculo e recuperação de rede concluída, sem criar conta real nem enviar e-mail real.
 
-- 245 testes selecionados, 41 classes, sem falhas, erros ou testes ignorados.
-- Release e assinatura original verificados; 22 classes JNI preservadas.
-- Atualização por cima instalada no King, preservando a identidade e os dados do aplicativo.
-- Dashcam com áudio e início automático retomados; crescimento real do arquivo no cartão confirmado.
-- Observador vinculado, base e lingueta ativos; localização Android ligada e solicitações GPS do BYDION ativas.
+Loja, catálogos, licenças, favoritos, lingueta, Freeform, AI, captura, gravações, destinos e processo de energia/Sentinela preservados nesta alteração. Permissões de segurança continuam exigindo confirmação do proprietário.
 
-## Limitações e pendências
+## Pendências
 
-O mapa e a imagem no celular não foram conferidos pelo proprietário nesta rodada. A recuperação automática após desligar a ignição, a volta da tela e da Dashcam ao religar, o acesso remoto nesse ciclo e a latência percebida ainda precisam de validação física desta versão. Não se declara homologação completa do Sentinela ou compatibilidade universal com outros modelos.
+A primeira autorização física da 4.0.171 e a entrega real do e-mail de confirmação ainda precisam ser conferidas. A 4.0.170 foi instalada e consultada no King com conta existente; isso não substitui a validação do primeiro acesso da 171. Não houve novo ensaio de ignição, USB ou Sentinela nesta alteração. Não se declara homologação completa, compatibilidade universal nem ausência de atraso de rede.
 
 ## Arquivo
 
 - Pacote: com.bydion.tools
-- Versão: 4.0.167
-- Código: 207
-- Tamanho: 101724440 bytes
-- SHA-256: 82a8a20931512cb79b9605b0503065a0af2ad7ed3ae333a9ff76e9cd80bcd15d
-
-A velocidade de abertura também depende da rede e da negociação da sessão; não se promete ausência de atraso.
+- Versão: 4.0.171
+- Código: 211
+- Tamanho: 101736728 bytes
+- SHA-256: 76a7b7dbab998060ec6de49463451a51d05477c86be9bc6309b54b4c25e71a72
 
 ## Histórico
 
-[4.0.163](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.163) · [4.0.142](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.142) · [4.0.141](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.141) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)
+[4.0.167](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.167) · [4.0.163](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.163) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)
 
 [Como funciona o canal de atualizações](ATUALIZACOES.md)
