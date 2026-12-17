@@ -1,55 +1,46 @@
-# BYDION Tools 4.0.163 — 16/12/2026
+# BYDION Tools 4.0.167 — 17/12/2026
 
-[Baixar APK 4.0.163](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.163/BYDION-4.0.163.apk) · [Notas e pendências](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.163)
+[Baixar APK 4.0.167](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.167/BYDION-4.0.167.apk) · [Release e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.167)
 
-Corrige a retomada da escuta GPS/rede e adiciona ativação explícita da localização Android na central, reaproveitando o ADB autorizado e respeitando restrições do sistema. Inclui as melhorias acumuladas de recuperação limitada do observador e início automático. Dados e configurações existentes são preservados.
+Instale por cima, sem desinstalar nem limpar dados. Nas versões compatíveis, use **ATUALIZAR BYDION → VERIFICAR AGORA → ATUALIZAR POR ADB**, com ADB previamente autorizado. Versões muito antigas com limite de 50 MiB precisam instalar o APK manualmente uma vez.
 
-Validado no King Android 10: atualização por cima da 4.0.162 com a assinatura original, UID preservado, ouvintes GPS/rede ativos, posição real com precisão de 4 m, base e observador ativos, Dashcam retomada com áudio no cartão. Sentinela armado. 140 testes distintos selecionados aprovados no computador.
 
-Pendentes nesta versão: mapa/nome Wi-Fi no celular, fluxo de ativação a partir do GPS desligado, novo ciclo de ignição/reboot e homologação física nos demais modelos. Não declara Sentinela e energia resolvidos em todos os veículos. Consulte as notas antes de atualizar e faça a instalação estacionado.
+Atualização assinada com a chave original, destinada à instalação por cima do BYDION existente. Atualize com o veículo estacionado e a central ligada.
 
-Pacote `com.bydion.tools` · código 203 · 101.716.248 bytes. SHA-256: `cecdbd3c67fbf0f999feada8292900d31e25fa123cc5453b862c535f0973efbc`.
+## Melhorias
 
----
+- Recuperação única da localização anteriormente ligada após uma transição de estacionamento reconhecida no King Android 10. Reutiliza a autorização ADB existente; respeita permissões e compartilhamento.
+- Última posição autorizada mantida em memória com o horário real da leitura.
+- Consultas de GPS e estado em fila independente das operações de mídia e arquivos, reduzindo uma fonte de espera interna.
+- Ajuste da checagem alternativa do observador em estacionamento quando a acessibilidade não fornece janelas. Câmera original ocupada e visibilidade desconhecida continuam protegidas.
+- Correções acumuladas das versões 4.0.164–4.0.166.
 
-# BYDION Tools 4.0.142 — 10/12/2026
+Catálogos, licenças, favoritos, layout, AI e processo de energia/USB preservados nesta atualização.
 
-[Baixar APK 4.0.142](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/BYDION-4.0.142.apk) · [Alterações e pendências](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.142/README-BYDION-4.0.142.md)
+## Verificado
 
-Preparação USB em lote com seleção de aplicativos, escolha única do pendrive e resultado individual. FilmTV na aba Denza. Atualização por cima da 4.0.141 e cópia de dois APKs verificadas no King Android 10; 72 testes Android selecionados aprovados. Assinatura original. Sentinela com ignição desligada ainda depende de validação física; consulte as demais limitações no README.
+- 245 testes selecionados, 41 classes, sem falhas, erros ou testes ignorados.
+- Release e assinatura original verificados; 22 classes JNI preservadas.
+- Atualização por cima instalada no King, preservando a identidade e os dados do aplicativo.
+- Dashcam com áudio e início automático retomados; crescimento real do arquivo no cartão confirmado.
+- Observador vinculado, base e lingueta ativos; localização Android ligada e solicitações GPS do BYDION ativas.
 
----
+## Limitações e pendências
 
-# BYDION Tools 4.0.141 — 10/12/2026
+O mapa e a imagem no celular não foram conferidos pelo proprietário nesta rodada. A recuperação automática após desligar a ignição, a volta da tela e da Dashcam ao religar, o acesso remoto nesse ciclo e a latência percebida ainda precisam de validação física desta versão. Não se declara homologação completa do Sentinela ou compatibilidade universal com outros modelos.
 
-[Baixar APK 4.0.141](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/BYDION-4.0.141.apk) · [Correcoes e pendencias](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.141/README-BYDION-4.0.141.md)
+## Arquivo
 
-Lingueta: janela expandida dimensionada pelo display fisico para evitar cortes. Inclui Maps Denza e ajustes USB/Geely. 90 testes Android aprovados; assinatura original. Validacao fisica na central ainda pendente. Cameras/Sentinela com ignicao desligada nao foram declarados resolvidos.
+- Pacote: com.bydion.tools
+- Versão: 4.0.167
+- Código: 207
+- Tamanho: 101724440 bytes
+- SHA-256: 82a8a20931512cb79b9605b0503065a0af2ad7ed3ae333a9ff76e9cd80bcd15d
 
----
+A velocidade de abertura também depende da rede e da negociação da sessão; não se promete ausência de atraso.
 
-# BYDION Tools
+## Histórico
 
-Canal oficial de atualizações do BYDION Tools para centrais multimídia.
-
-## Download
-
-**[BAIXAR BYDION TOOLS 4.0.87 — APK](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.87/BYDION-4.0.87.apk)**
-
-[Ver a última versão e os arquivos](https://github.com/Dionatan1780/bydion-updates/releases/latest) · [Novidades e instruções da 4.0.87](RELEASE-4.0.87.md)
-
-Instale por cima do BYDION principal, sem desinstalar nem limpar os dados. O APK usa o mesmo pacote e a assinatura original.
-
-Versões antigas com limite de atualização de 50 MiB precisam baixar este APK manualmente uma vez. Esta versão corrige o limite para as próximas atualizações com modelos de IA.
-
-A chamada por voz “BYDION” continua experimental: os ajustes passaram nos testes com gravações, mas falta confirmar o reconhecimento ao vivo na central.
-
-## Integridade
-
-Versão 4.0.87 · código 127 · pacote `com.bydion.tools` · 104.291.761 bytes.
-
-SHA-256:
-
-`d0692cf13f2f3c174288643bf153cbb76996de889e23545f5f330611271ef03a`
+[4.0.163](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.163) · [4.0.142](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.142) · [4.0.141](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.141) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)
 
 [Como funciona o canal de atualizações](ATUALIZACOES.md)
