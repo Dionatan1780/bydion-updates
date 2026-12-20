@@ -1,40 +1,39 @@
-# BYDION Tools 4.0.171 — 17/12/2026
+# BYDION Tools 4.0.177 — 20/12/2026
 
-[Baixar APK 4.0.171](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.171/BYDION-4.0.171.apk) · [Release e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.171)
+[Baixar APK 4.0.177](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.177/BYDION-4.0.177.apk) · [Release e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.177)
 
-Instale por cima, sem desinstalar nem limpar dados. Nas versões compatíveis, use **ATUALIZAR BYDION → VERIFICAR AGORA → ATUALIZAR POR ADB**, com ADB previamente autorizado. Versões muito antigas com limite de 50 MiB precisam instalar o APK manualmente uma vez. Atualize estacionado, com a central ligada.
+Instale por cima, sem desinstalar nem limpar dados, com a central ligada e o carro estacionado. Nas versões compatíveis, use **ATUALIZAR BYDION → VERIFICAR AGORA**. A instalação por ADB requer autorização prévia. Versões antigas com limite de 50 MiB precisam instalar o APK manualmente uma vez.
 
-## Primeiro acesso simplificado
+## Correções e melhorias
 
-1. Abra CÂMERAS e confirme o preparo e as solicitações Android/ADB que forem necessárias. Autorizações válidas são reaproveitadas.
-2. Leia o QR CRIAR CONTA, cadastre e-mail e senha e confirme o e-mail recebido. Quem já tem conta pode pular essa leitura.
-3. Na central, toque JÁ TENHO CONTA · CONECTAR ESTA CENTRAL. Leia o QR de conexão, solicite o vínculo e confirme o e-mail correto na central.
-4. Depois de vincular, use o Meu BYDION no celular. Conta já vinculada não precisa refazer o cadastro ou QR a cada acesso.
+- Sentinela: corrige uma solicitação de recuperação autorizada que era ignorada quando o serviço já estava aberto aguardando. A recuperação confere novamente a ignição e a autorização; tentativas duplicadas não prolongam o prazo de estacionamento.
+- Mantém as melhorias da 4.0.176: DRL nos perfis BYD compatíveis, diagnóstico do microG e reinstalação explícita da mesma versão quando a assinatura confere, além dos ajustes na sinalização inicial das câmeras e na consulta das pastas de gravação.
+- Conta vinculada, permissões válidas, gravações e destinos existentes são preservados. Autorizações Android continuam dependendo da confirmação do proprietário.
+- YouTube, microG e catálogos não foram alterados nesta compilação. Esta versão não é uma correção comprovada do travamento do YouTube após um minuto.
 
-Cadastro e confirmação de e-mail não consomem mais o prazo do QR de vínculo. Falhas temporárias de rede permitem repetir com o mesmo QR; a confirmação após segundo plano é conferida antes de declarar expiração. QR aberto numa aba existente também é reconhecido. O prazo de segurança permanece: uma tentativa realmente expirada, cancelada, recusada ou encerrada pode precisar de novo QR.
+## Verificação
 
-Pagamento ou aprovação administrativa continuam necessários para liberar o serviço.
+40 testes Android direcionados em cinco suítes passaram, incluindo sete novos testes de regressão. Assinatura original, integridade do APK e 22 classes da ponte JNI conferidas. O código web não foi alterado nesta compilação.
 
-## Verificado e preservado
+No King Android 10, estacionado e no Wi-Fi, o teste confirmou tela apagada, USB ligado e câmeras acessíveis pelo celular com a ignição desligada. O cartão SD foi recuperado automaticamente e o Sentinela gravou um clipe de **3 min 51,68 s**, decodificado integralmente sem erros no computador. Ao religar, a tela acendeu sozinha, a base voltou online, a Dashcam retomou e o Sentinela ficou armado.
 
-95 testes Android e 63 web aprovados. Release assinado com o certificado original e 22 classes JNI preservadas. Site publicado e 77 arquivos públicos conferidos. Simulação local de cadastro, confirmação, login, vínculo e recuperação de rede concluída, sem criar conta real nem enviar e-mail real.
+## Pendências e limites
 
-Loja, catálogos, licenças, favoritos, lingueta, Freeform, AI, captura, gravações, destinos e processo de energia/Sentinela preservados nesta alteração. Permissões de segurança continuam exigindo confirmação do proprietário.
-
-## Pendências
-
-A primeira autorização física da 4.0.171 e a entrega real do e-mail de confirmação ainda precisam ser conferidas. A 4.0.170 foi instalada e consultada no King com conta existente; isso não substitui a validação do primeiro acesso da 171. Não houve novo ensaio de ignição, USB ou Sentinela nesta alteração. Não se declara homologação completa, compatibilidade universal nem ausência de atraso de rede.
+- **GPS com a ignição desligada ainda pendente:** neste teste, o firmware desligou a localização; ela voltou ao religar a ignição.
+- O texto **ACC: ligado** apareceu no clipe de estacionamento e precisa de revisão.
+- A correção da recuperação após recriação do processo passou nos testes no computador; o teste físico bem-sucedido não recriou o processo.
+- Não houve validação desta versão durante uma noite inteira, no 4G do veículo ou em outros modelos. Não há medição que comprove abertura instantânea das câmeras.
 
 ## Arquivo
 
 - Pacote: com.bydion.tools
-- Versão: 4.0.171
-- Código: 211
-- Tamanho: 101736728 bytes
-- SHA-256: 76a7b7dbab998060ec6de49463451a51d05477c86be9bc6309b54b4c25e71a72
+- Versão: 4.0.177
+- Código: 217
+- Tamanho: 101744920 bytes
+- SHA-256: f1c3c65df547aa913cee1b81f737bf561433e98daa7235aa23faf2fe81cf4549
 
 ## Histórico
 
-[4.0.167](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.167) · [4.0.163](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.163) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)
+[4.0.171](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.171) · [4.0.167](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.167) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)
 
-[Como funciona o canal de atualizações](ATUALIZACOES.md)
+[Como funciona o canal de atualizações](https://github.com/Dionatan1780/bydion-updates/blob/main/ATUALIZACOES.md)
