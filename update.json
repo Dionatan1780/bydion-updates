@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 218,
-  "latestVersionName": "4.0.178",
+  "latestVersionCode": 219,
+  "latestVersionName": "4.0.179",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.178/BYDION-4.0.178.apk",
-  "sha256": "63196795d0a543e867a4729a3f2ea07cbf5c806ac8cf58776459936a52ea66e1",
-  "size": 101744920,
-  "notes": "Novos planos: loja + câmeras R$100/ano; somente câmeras R$10/mês; somente loja R$60/ano. Primeiro ano incluído no desbloqueio após aprovação, sem renovar a cortesia automaticamente. Acesso remoto às câmeras depende da validade paga e volta após confirmação do pagamento. Licenças e períodos já pagos preservados; sem débito recorrente automático. Mantém correções do Sentinela da 4.0.177. GPS com ignição desligada e texto ACC seguem pendentes. Assinatura original; atualize estacionado, por cima e sem limpar dados."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.179/BYDION-4.0.179.apk",
+  "sha256": "ffa77f7ca3166c4808ca84bae90cf51c2e8456f709fe4d646e71561f4e7b813d",
+  "size": 101749016,
+  "notes": "Corrige o bloqueio do botão ADB com gravação ativa: nas próximas atualizações, baixa/verifica antes de salvar o clipe e pausar temporariamente as câmeras. Modos automáticos autorizados retomam; falha/cancelamento libera a pausa. Atualização automática em segundo plano aguarda captura ociosa. PRIMEIRA INSTALAÇÃO: na 178 ou anterior, pare e salve a gravação uma vez e use o instalador Android/ATV Tools para receber esta correção; reative o automático caso o tenha parado. Atualize com ignição ligada e carro estacionado, sem desinstalar nem limpar dados. Fluxo novo testado no PC, ainda sem ensaio físico no King. GPSoff/ACC/YouTube seguem pendentes."
 }
