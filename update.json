@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 211,
-  "latestVersionName": "4.0.171",
+  "latestVersionCode": 217,
+  "latestVersionName": "4.0.177",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.171/BYDION-4.0.171.apk",
-  "sha256": "76a7b7dbab998060ec6de49463451a51d05477c86be9bc6309b54b4c25e71a72",
-  "size": 101736728,
-  "notes": "Primeiro acesso às câmeras simplificado: preparo das permissões ao abrir, cadastro separado do vínculo, tentativa com o mesmo QR após falha de rede e retomada da confirmação sem nova leitura. Assinatura original; 95 testes Android e 63 web aprovados. Conta existente e demais recursos preservados. Primeira autorização física da 4.0.171 e entrega real do e-mail ainda pendentes; consulte o README. Atualize estacionado, sem desinstalar nem limpar dados."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.177/BYDION-4.0.177.apk",
+  "sha256": "f1c3c65df547aa913cee1b81f737bf561433e98daa7235aa23faf2fe81cf4549",
+  "size": 101744920,
+  "notes": "Sentinela: recuperação autorizada agora é processada mesmo com o serviço já aguardando, sem prolongar o prazo em tentativas duplicadas. Mantém melhorias de DRL, diagnóstico microG e câmeras da 4.0.176. 40 testes Android direcionados aprovados; assinatura original. No King, gravou 3 min 51 s com ignição desligada e retomou a Dashcam ao religar. GPS durante estacionamento e texto ACC continuam pendentes; outras centrais e 4G não homologados. YouTube e catálogos inalterados. Atualize estacionado, sem desinstalar nem limpar dados; detalhes no README."
 }
