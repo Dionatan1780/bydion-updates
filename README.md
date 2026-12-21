@@ -1,37 +1,27 @@
-# BYDION Tools 4.0.179 — atualização com câmeras ativas
+# BYDION Tools 4.0.182
 
-[Baixar APK 4.0.179](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.179/BYDION-4.0.179.apk) · [Release e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.179)
+[Baixar APK 4.0.182](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.182/BYDION-4.0.182.apk) · [Versão e anexos](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.182) · [Versões anteriores](https://github.com/Dionatan1780/bydion-updates/releases)
 
-## Correção do atualizador
+## O que mudou
 
-O botão **ATUALIZAR POR ADB** não exige mais desligar a Dashcam antes de baixar a próxima versão. O download continua com a gravação funcionando. Depois de verificar assinatura, tamanho e SHA do APK, inclusive a cópia enviada ao ADB, o BYDION solicita a finalização do clipe e pausa temporariamente a captura para instalar.
+- **Sentinela e Dashcam.** Corrigimos uma falha que encerrava o Sentinela logo após o Android reiniciar o aplicativo. A retomada respeita o período de estacionamento escolhido e os limites de temperatura.
+- **Início automático no King.** Em centrais compatíveis, o BYDION confere a própria opção no gerenciador da BYD após a atualização. O ajuste automático depende das autorizações já concedidas e do veículo em P. Também melhoramos o retorno da tela ao ligar a ignição.
+- **Recargas.** Com a base ativa, a conta vinculada e o compartilhamento autorizado, a central pode registrar novas recargas sem manter o celular aberto. Esta versão inclui a permissão BYD de leitura de recarga. A disponibilidade dos dados depende do veículo. Valores estimados em kWh não medem o consumo na tomada. Os períodos sem leitura podem resultar em registros parciais.
 
-A instalação só é enviada quando o gravador terminou e a câmera foi liberada. Se uma captura não finalizar em até 20 segundos, a instalação é interrompida; não há liberação forçada da câmera. Cancelamento ou falha confirmada desfaz a pausa. A pausa tem limite para não ficar presa após um resultado incerto; o estado de instalação continua sendo consultado antes de repetir.
+## Como atualizar
 
-Permissões, contas, destinos de gravação e opções de Dashcam/Sentinela são preservados. Após substituir o APK, os modos automáticos já autorizados retomam pelas regras existentes do Android, do observador, de temperatura e da central. Uma prévia local aberta pode precisar ser fechada antes da instalação.
-
-Atualizações automáticas em segundo plano continuam adiando enquanto há captura ativa; quando ocioso, o atualizador reserva a câmera para impedir uma nova captura durante a substituição. Mantenha a ignição e a central ligadas, com o carro estacionado, durante a atualização. Se a central apagar antes da instalação, a operação é adiada. Suporte remoto e fila de instalações continuam protegidos.
-
-## Primeira instalação desta correção
-
-**A versão antiga ainda possui o bloqueio antigo.** Para passar da 4.0.178 ou anterior para a 4.0.179, pare e salve a gravação uma vez e instale por cima. Você pode usar **ATUALIZAR BYDION → VERIFICAR AGORA → INSTALADOR ANDROID**, ou o APK acima pelo instalador/ATV Tools. Não desinstale nem limpe dados. Se usou PARAR E SALVAR e ele desativou o início automático antigo, reative a opção após instalar.
-
-A nova pausa controlada do botão ADB vale para as atualizações seguintes, quando a 4.0.179 já estiver instalada. Não é possível remover uma condição do código antigo apenas trocando o arquivo do servidor.
+1. Estacione em P e mantenha a ignição e a multimídia ligadas. Aguarde o fechamento de gravações importantes. A instalação interrompe temporariamente a captura.
+2. Atualize pelo BYDION ou instale o APK sobre a versão anterior. Preserve o aplicativo e seus dados. Se estiver na 4.0.178 ou anterior e o ADB bloquear a atualização, salve e pare a gravação antes de instalar pelo Android. Reative depois os modos que tiver parado.
+3. Abra o BYDION e confira **Câmeras**, o cartão e a gravação. Se houver aviso de início automático pendente no King, use a opção da própria central para permitir o início do BYDION Tools.
 
 ## Validação e limites
 
-83 testes Android em 10 suítes passaram, sem falhas, erros ou ignorados. Cobrem liberação após finalização, limite de espera, cancelamento, reserva sem interromper captura ativa, central apagada, nonce antigo, recebimento do novo pacote, script de instalação, gravador, início da base e Sentinela. Assinatura original e 22 classes da ponte JNI conferidas. Catálogos e permissões preservados.
+Um King GS completou um ciclo de desligamento e partida. O Sentinela começou a gravar cerca de 8 segundos após o Android encerrar o aplicativo. A tela acendeu sozinha e a Dashcam retomou com áudio. Pode haver intervalos sem gravação e pequenos clipes incompletos nas transições. A operação durante uma noite inteira, a medição de uma recarga completa e o comportamento nos demais modelos ainda precisam de validação.
 
-O novo fluxo ainda precisa de ensaio físico no King. Não houve instalação ou alteração da central durante esta preparação. Os testes anteriores da 4.0.177 não comprovam este fluxo novo. GPS com ignição desligada, texto ACC do vídeo, YouTube e validação em outros modelos continuam pendentes.
+## Conferência do arquivo
 
-Preços e pagamentos permanecem como na 4.0.178: completo R$ 100/ano, câmeras R$ 10/mês, somente loja R$ 60/ano; primeiro ano incluído no desbloqueio após aprovação. Site, servidor de pagamentos, YouTube e microG não foram alterados nesta compilação.
+- Pacote `com.bydion.tools` · código 222
+- Tamanho de 101.765.400 bytes
+- SHA-256 `77f1703c8829046bb62a9c3e1ab8055ede4089c0854bcf70c5790410bc4e6d3e`
 
-## Arquivo
-
-- Pacote: com.bydion.tools
-- Versão: 4.0.179
-- Código: 219
-- Tamanho: 101749016 bytes
-- SHA-256: ffa77f7ca3166c4808ca84bae90cf51c2e8456f709fe4d646e71561f4e7b813d
-
-[4.0.178](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.178) · [4.0.177](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.177) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)
+[Versão 4.0.179](https://github.com/Dionatan1780/bydion-updates/releases/tag/v4.0.179) · [Todas as versões](https://github.com/Dionatan1780/bydion-updates/releases)

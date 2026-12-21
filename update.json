@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 219,
-  "latestVersionName": "4.0.179",
+  "latestVersionCode": 222,
+  "latestVersionName": "4.0.182",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.179/BYDION-4.0.179.apk",
-  "sha256": "ffa77f7ca3166c4808ca84bae90cf51c2e8456f709fe4d646e71561f4e7b813d",
-  "size": 101749016,
-  "notes": "Corrige o bloqueio do botão ADB com gravação ativa: nas próximas atualizações, baixa/verifica antes de salvar o clipe e pausar temporariamente as câmeras. Modos automáticos autorizados retomam; falha/cancelamento libera a pausa. Atualização automática em segundo plano aguarda captura ociosa. PRIMEIRA INSTALAÇÃO: na 178 ou anterior, pare e salve a gravação uma vez e use o instalador Android/ATV Tools para receber esta correção; reative o automático caso o tenha parado. Atualize com ignição ligada e carro estacionado, sem desinstalar nem limpar dados. Fluxo novo testado no PC, ainda sem ensaio físico no King. GPSoff/ACC/YouTube seguem pendentes."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.182/BYDION-4.0.182.apk",
+  "sha256": "77f1703c8829046bb62a9c3e1ab8055ede4089c0854bcf70c5790410bc4e6d3e",
+  "size": 101765400,
+  "notes": "Melhora a retomada do Sentinela, da Dashcam e da tela no King. Inclui histórico automático de recargas nas centrais compatíveis, com compartilhamento autorizado. Atualize em P com a central ligada, sem desinstalar ou limpar dados. A instalação pausa a gravação. Na 4.0.178 ou anterior, se o ADB bloquear a atualização, salve e pare a gravação antes de instalar pelo Android. Confira o início automático e a retomada das gravações após atualizar."
 }
