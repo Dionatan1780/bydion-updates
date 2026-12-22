@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 222,
-  "latestVersionName": "4.0.182",
+  "latestVersionCode": 225,
+  "latestVersionName": "4.0.185",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.182/BYDION-4.0.182.apk",
-  "sha256": "77f1703c8829046bb62a9c3e1ab8055ede4089c0854bcf70c5790410bc4e6d3e",
-  "size": 101765400,
-  "notes": "Melhora a retomada do Sentinela, da Dashcam e da tela no King. Inclui histórico automático de recargas nas centrais compatíveis, com compartilhamento autorizado. Atualize em P com a central ligada, sem desinstalar ou limpar dados. A instalação pausa a gravação. Na 4.0.178 ou anterior, se o ADB bloquear a atualização, salve e pare a gravação antes de instalar pelo Android. Confira o início automático e a retomada das gravações após atualizar."
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.185/BYDION-4.0.185.apk",
+  "sha256": "4784da5aefaf2eefe2c5805381b28dd8ae3b952c0a99cc7bccc1bc7c614f2599",
+  "size": 101769496,
+  "notes": "Melhorias na retomada das gravações e no acesso aos controles de câmera. No King, a Dashcam voltou a gravar após a ignição. O Observador pode ficar aguardando conexão. Confira Câmeras e Acessibilidade após ligar. Atualize em P, com a central ligada. Pare e salve a gravação antes de instalar e reative os modos que usava depois. Não desinstale nem limpe os dados."
 }
