@@ -1,11 +1,11 @@
-# BYDION Tools 4.0.185
+# BYDION Tools 4.0.187
 
-[Baixar APK 4.0.185](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.185/BYDION-4.0.185.apk) · [Versões anteriores](https://github.com/Dionatan1780/bydion-updates/releases)
+[Baixar APK 4.0.187](https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.187/BYDION-4.0.187.apk) · [Versões anteriores](https://github.com/Dionatan1780/bydion-updates/releases)
 
-## Câmeras e gravações
+## Loja de aplicativos
 
-- Acesso aos controles de gravação e recuperação da base após interrupções do Android.
-- No King testado, o Sentinela salvou os vídeos com a ignição desligada e a Dashcam voltou a gravar com áudio cerca de seis segundos após ligar.
+- O BYDION Connect para internet do iPhone fica em **Apps → Denza**. O botão abre as instruções e os códigos QR na própria tela.
+- Jetour T1, T2 e J08 aparecem no mesmo botão de catálogo de Tiggo, Omoda e Jaecoo.
 
 **Limitação conhecida** — O Observador pode permanecer aguardando conexão após ligar o carro, mesmo com permissão. Confira o diagnóstico em Câmeras e o Observador BYDION em Acessibilidade. O resultado pode variar conforme a central.
 
@@ -15,6 +15,6 @@
 2. Instale sobre a versão atual, sem desinstalar ou limpar os dados.
 3. Abra o BYDION, confira os acessos em Câmeras e reative os modos que utilizava. Confira o vídeo ao vivo e a gravação no cartão.
 
-Pacote `com.bydion.tools` · código 225 · 101769496 bytes
+Pacote `com.bydion.tools` · código 227 · 101769496 bytes
 
-SHA-256 `4784da5aefaf2eefe2c5805381b28dd8ae3b952c0a99cc7bccc1bc7c614f2599`
+SHA-256 `ba5b543d29e35af55f5115923d7cf2404040c033d96ae27ea51ba7ac19059b67`
