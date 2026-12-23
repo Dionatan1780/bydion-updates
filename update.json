@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 225,
-  "latestVersionName": "4.0.185",
+  "latestVersionCode": 227,
+  "latestVersionName": "4.0.187",
   "packageName": "com.bydion.tools",
-  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.185/BYDION-4.0.185.apk",
-  "sha256": "4784da5aefaf2eefe2c5805381b28dd8ae3b952c0a99cc7bccc1bc7c614f2599",
+  "apkUrl": "https://github.com/Dionatan1780/bydion-updates/releases/download/v4.0.187/BYDION-4.0.187.apk",
+  "sha256": "ba5b543d29e35af55f5115923d7cf2404040c033d96ae27ea51ba7ac19059b67",
   "size": 101769496,
-  "notes": "Melhorias na retomada das gravações e no acesso aos controles de câmera. No King, a Dashcam voltou a gravar após a ignição. O Observador pode ficar aguardando conexão. Confira Câmeras e Acessibilidade após ligar. Atualize em P, com a central ligada. Pare e salve a gravação antes de instalar e reative os modos que usava depois. Não desinstale nem limpe os dados."
+  "notes": "BYDION Connect para iPhone agora em Apps → Denza. Jetour T1, T2 e J08 incluídos no botão da loja. Atualize em P com a central ligada. Salve a gravação antes de atualizar e confira o Observador e as câmeras ao terminar."
 }
